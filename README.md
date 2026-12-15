@@ -3,6 +3,11 @@
 **Free & Source-Available Android companion app for BMW / MINI EntryNav2 Head Units.**  
 Install, verify, update, collect sanitized logs, or cleanly uninstall **Android Auto** (`Jiraiya43`) and **Apple CarPlay** (`oguzkarcan`) directly from your smartphone over ENET — plus a built-in read-only/interactive **SSH terminal**.
 
+<img width="185" alt="image" src="https://github.com/user-attachments/assets/e3551839-4c76-4274-a4a7-89f9212cb370" />
+<img width="185" alt="image" src="https://github.com/user-attachments/assets/eabe4708-d004-4f78-8bd9-d6cb58ba50a4" />
+<img width="185" alt="image" src="https://github.com/user-attachments/assets/45c60b77-4589-42a4-8bcf-4fc0282d423c" />
+<img width="185" alt="image" src="https://github.com/user-attachments/assets/2a9c20cc-869e-4ce5-a8e7-b49be2dedced" />
+
 > **IMPORTANT — SSH PREREQUISITE (READ BEFORE DOWNLOADING)**  
 > This app requires an EntryNav2 Head Unit with **SSH root access already unlocked** and a known root password.  
 > - This app **does NOT unlock SSH** on your Head Unit (SSH unlocking is an external third-party procedure, typically paid).  
@@ -42,6 +47,8 @@ Published as an unofficial companion app with permission from the respective mod
 
 ## License & Legal Disclaimer
 
-- **License:** [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/) — Free for personal, non-commercial use. Commercial use, resale, or paid redistribution is strictly prohibited.
+- **License:** [PolyForm Noncommercial License 1.0.0](LICENSE) — Free for personal, non-commercial use. Commercial use, resale, or paid redistribution is strictly prohibited.
 - **Trademarks:** This is an independent, unofficial project. It is **not** affiliated with, endorsed by, or sponsored by BMW AG, MINI, Google LLC, or Apple Inc. All trademarks belong to their respective owners.
 - **Use at Your Own Risk:** This tool performs `root` operations on automotive head units. Software is provided **"AS IS"** without warranty of any kind. The author assumes no liability for vehicle damage, data loss, or head unit malfunctions.
+
+
